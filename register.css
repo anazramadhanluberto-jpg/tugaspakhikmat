@@ -1,0 +1,727 @@
+/* GOOGLE FONT */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f4f7fe;
+    color:#1e293b;
+}
+
+/* NAVBAR */
+
+.navbar{
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+/* LOGO */
+
+.logo-text{
+    font-size:28px;
+    color:#16a34a !important;
+}
+
+/* NAV LINK */
+
+.nav-link-custom{
+    text-decoration:none;
+    color:#334155;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.nav-link-custom:hover{
+    color:#16a34a;
+}
+
+.nav-link-custom.active{
+    color:#16a34a;
+    font-weight:600;
+}
+
+/* HERO */
+
+.hero-section{
+    padding:90px 0;
+}
+
+/* BADGE */
+
+.hero-badge{
+    background:#dcfce7;
+    color:#16a34a;
+    padding:10px 20px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+}
+
+/* TITLE */
+
+.hero-title{
+    font-size:58px;
+    font-weight:700;
+    line-height:1.2;
+    margin-top:25px;
+}
+
+/* TEXT */
+
+.hero-text{
+    color:#64748b;
+    font-size:18px;
+    line-height:1.8;
+    margin-top:20px;
+}
+
+/* IMAGE */
+
+.hero-image{
+    width:100%;
+    max-width:550px;
+}
+
+/* SECTION */
+
+.popular-section{
+    padding:70px 0;
+}
+
+/* TITLE */
+
+.section-title{
+    margin-bottom:40px;
+}
+
+.section-title h2{
+    font-size:40px;
+    font-weight:700;
+}
+
+.section-title p{
+    color:#64748b;
+    margin-top:10px;
+}
+
+/* CARD */
+
+.restaurant-card{
+    background:white;
+    border-radius:24px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.06);
+    transition:0.4s;
+}
+
+/* HOVER */
+
+.restaurant-card:hover{
+    transform:translateY(-10px);
+}
+
+/* IMAGE */
+
+.restaurant-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+/* BODY */
+
+.card-body-custom{
+    padding:24px;
+}
+
+/* TITLE */
+
+.card-body-custom h4{
+    font-size:24px;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+/* TEXT */
+
+.card-body-custom p{
+    color:#64748b;
+    font-size:15px;
+}
+
+/* FOOTER */
+
+.footer{
+    background:white;
+    padding:35px 0;
+    margin-top:50px;
+    border-top:1px solid #e2e8f0;
+}
+
+.footer h5{
+    font-weight:700;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .hero-section{
+        text-align:center;
+    }
+
+    .hero-title{
+        font-size:42px;
+    }
+
+    .hero-image{
+        margin-top:40px;
+    }
+
+}
+
+/* HEADER */
+
+.restaurant-header{
+    padding:80px 0 50px;
+}
+
+.restaurant-header h1{
+    font-size:52px;
+    font-weight:700;
+}
+
+.restaurant-header p{
+    color:#64748b;
+    margin-top:15px;
+    font-size:18px;
+}
+
+/* SEARCH */
+
+.search-section{
+    margin-bottom:50px;
+}
+
+.search-box{
+    background:white;
+    padding:15px;
+    border-radius:24px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.05);
+
+    display:flex;
+    gap:15px;
+}
+
+.search-input{
+    border:none;
+    box-shadow:none !important;
+    padding:14px;
+    font-size:16px;
+}
+
+.search-btn{
+    width:60px;
+    border-radius:16px;
+}
+
+/* EMPTY */
+
+.empty-card{
+    background:white;
+    border-radius:24px;
+    padding:80px 20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.05);
+}
+
+.empty-card i{
+    font-size:70px;
+    color:#cbd5e1;
+}
+
+.empty-card h3{
+    margin-top:20px;
+    font-weight:700;
+}
+
+.empty-card p{
+    color:#64748b;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .restaurant-header h1{
+        font-size:38px;
+    }
+
+    .search-box{
+        flex-direction:column;
+    }
+
+    .search-btn{
+        width:100%;
+    }
+
+}
+
+/* DETAIL SECTION */
+
+.detail-section{
+    padding:70px 0;
+}
+
+/* DETAIL CARD */
+
+.detail-card{
+    background:white;
+    border-radius:32px;
+    padding:40px;
+    box-shadow:0 10px 40px rgba(0,0,0,0.06);
+}
+
+/* IMAGE */
+
+.detail-image{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+    border-radius:24px;
+}
+
+/* BADGE */
+
+.detail-badge{
+    background:#dcfce7;
+    color:#16a34a;
+    padding:10px 18px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+}
+
+/* TITLE */
+
+.detail-title{
+    font-size:52px;
+    font-weight:700;
+    margin-top:25px;
+}
+
+/* ADDRESS */
+
+.detail-address{
+    color:#16a34a;
+    font-size:18px;
+    margin-top:18px;
+    font-weight:500;
+}
+
+/* DESCRIPTION */
+
+.detail-description{
+    color:#64748b;
+    line-height:1.9;
+    margin-top:25px;
+    font-size:16px;
+}
+
+/* INFO */
+
+.detail-info{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-top:30px;
+}
+
+/* BOX */
+
+.info-box{
+    background:#f8fafc;
+    padding:14px 18px;
+    border-radius:16px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-weight:500;
+}
+
+.info-box i{
+    color:#16a34a;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .detail-title{
+        font-size:40px;
+    }
+
+    .detail-image{
+        height:350px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .detail-card{
+        padding:25px;
+    }
+
+    .detail-title{
+        font-size:32px;
+    }
+
+    .detail-info{
+        flex-direction:column;
+    }
+
+}
+
+/* BOOKING SECTION */
+
+.booking-section{
+    padding:70px 0;
+}
+
+/* CARD */
+
+.booking-card{
+    background:white;
+    border-radius:32px;
+    padding:35px;
+    box-shadow:0 10px 40px rgba(0,0,0,0.06);
+}
+
+/* IMAGE */
+
+.booking-image{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+    border-radius:24px;
+}
+
+/* RESTAURANT INFO */
+
+.booking-restaurant-info{
+    margin-top:25px;
+}
+
+.booking-restaurant-info h3{
+    font-size:30px;
+    font-weight:700;
+}
+
+.booking-restaurant-info p{
+    color:#16a34a;
+    margin-top:10px;
+}
+
+/* FORM */
+
+.booking-form{
+    padding:10px 15px;
+}
+
+/* BADGE */
+
+.booking-badge{
+    background:#dcfce7;
+    color:#16a34a;
+    padding:10px 18px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+}
+
+/* TITLE */
+
+.booking-title{
+    font-size:46px;
+    font-weight:700;
+    margin-top:25px;
+}
+
+/* TEXT */
+
+.booking-text{
+    color:#64748b;
+    margin-top:18px;
+    line-height:1.8;
+}
+
+/* FORM CONTROL */
+
+.form-control{
+    border-radius:16px;
+    padding:14px;
+    border:1px solid #dbeafe;
+    transition:0.3s;
+}
+
+.form-control:focus{
+    border-color:#22c55e;
+    box-shadow:0 0 0 4px rgba(34,197,94,0.1);
+}
+
+/* LABEL */
+
+.form-label{
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .booking-title{
+        font-size:36px;
+    }
+
+    .booking-image{
+        height:300px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .booking-card{
+        padding:20px;
+    }
+
+    .booking-title{
+        font-size:30px;
+    }
+
+}
+
+/* HEADER */
+
+.my-booking-header{
+    padding:80px 0 50px;
+}
+
+.my-booking-header h1{
+    font-size:52px;
+    font-weight:700;
+}
+
+.my-booking-header p{
+    color:#64748b;
+    margin-top:15px;
+    font-size:18px;
+}
+
+/* CARD */
+
+.my-booking-card{
+    background:white;
+    border-radius:28px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.06);
+    transition:0.3s;
+}
+
+.my-booking-card:hover{
+    transform:translateY(-8px);
+}
+
+/* IMAGE */
+
+.my-booking-image{
+    width:100%;
+    height:100%;
+    min-height:260px;
+    object-fit:cover;
+}
+
+/* CONTENT */
+
+.my-booking-content{
+    padding:25px;
+}
+
+.my-booking-content h3{
+    font-size:28px;
+    font-weight:700;
+    margin-top:20px;
+}
+
+/* STATUS */
+
+.booking-status{
+    padding:10px 18px;
+    border-radius:30px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.booking-status.approved{
+    background:#dcfce7;
+    color:#16a34a;
+}
+
+.booking-status.pending{
+    background:#fef3c7;
+    color:#d97706;
+}
+
+/* INFO */
+
+.booking-info{
+    margin-top:20px;
+}
+
+.booking-info p{
+    color:#64748b;
+    margin-bottom:12px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.booking-info i{
+    color:#16a34a;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .my-booking-header h1{
+        font-size:38px;
+    }
+
+    .my-booking-image{
+        min-height:220px;
+    }
+
+    .my-booking-content h3{
+        font-size:24px;
+    }
+
+}
+
+/* PAYMENT HEADER */
+
+.payment-header{
+    padding:80px 0 50px;
+}
+
+.payment-header h1{
+    font-size:52px;
+    font-weight:700;
+}
+
+.payment-header p{
+    color:#64748b;
+    margin-top:15px;
+    font-size:18px;
+}
+
+/* CARD */
+
+.payment-card{
+    background:white;
+    border-radius:28px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.06);
+    transition:0.3s;
+}
+
+.payment-card:hover{
+    transform:translateY(-8px);
+}
+
+/* IMAGE */
+
+.payment-image{
+    width:100%;
+    height:100%;
+    min-height:260px;
+    object-fit:cover;
+}
+
+/* CONTENT */
+
+.payment-content{
+    padding:25px;
+}
+
+.payment-content h3{
+    font-size:28px;
+    font-weight:700;
+    margin-top:20px;
+}
+
+/* STATUS */
+
+.payment-status{
+    padding:10px 18px;
+    border-radius:30px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.payment-status.paid{
+    background:#dcfce7;
+    color:#16a34a;
+}
+
+.payment-status.pending{
+    background:#fef3c7;
+    color:#d97706;
+}
+
+/* INFO */
+
+.payment-info{
+    margin-top:20px;
+}
+
+.payment-info p{
+    color:#64748b;
+    margin-bottom:12px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.payment-info i{
+    color:#16a34a;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .payment-header h1{
+        font-size:38px;
+    }
+
+    .payment-image{
+        min-height:220px;
+    }
+
+    .payment-content h3{
+        font-size:24px;
+    }
+
+}

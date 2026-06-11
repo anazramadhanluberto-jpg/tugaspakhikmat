@@ -1,0 +1,296 @@
+/* GOOGLE FONT */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f4f7fe;
+    color:#1e293b;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:260px;
+    height:100vh;
+    background:linear-gradient(
+        180deg,
+        #22c55e,
+        #16a34a
+    );
+    position:fixed;
+    left:0;
+    top:0;
+    padding:30px 20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.sidebar h2{
+    color:white;
+    margin-bottom:40px;
+    font-size:28px;
+    font-weight:700;
+}
+
+/* MENU */
+
+.sidebar a{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:14px 18px;
+    margin-bottom:12px;
+    border-radius:14px;
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.3s;
+}
+
+/* HOVER */
+
+.sidebar a:hover{
+    background:rgba(255,255,255,0.15);
+    transform:translateX(5px);
+}
+
+/* ACTIVE */
+
+.sidebar a.active{
+    background:white;
+    color:#16a34a;
+    font-weight:600;
+}
+
+/* CONTENT */
+
+.content{
+    margin-left:280px;
+    padding:35px;
+}
+
+/* TITLE */
+
+.page-title{
+    margin-bottom:30px;
+}
+
+.page-title h1{
+    font-size:34px;
+    font-weight:700;
+}
+
+.page-title p{
+    color:#64748b;
+    margin-top:5px;
+}
+
+/* BUTTON */
+
+.btn-custom{
+    background:linear-gradient(
+        135deg,
+        #22c55e,
+        #16a34a
+    );
+    color:white;
+    padding:13px 22px;
+    border:none;
+    border-radius:14px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(34,197,94,0.3);
+}
+
+.btn-custom:hover{
+    transform:translateY(-3px);
+    color:white;
+    box-shadow:0 10px 20px rgba(34,197,94,0.4);
+}
+
+/* RESTAURANT CARD */
+
+.restaurant-card{
+    background:white;
+    border-radius:24px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.06);
+    transition:0.4s;
+    position:relative;
+}
+
+/* HOVER */
+
+.restaurant-card:hover{
+    transform:translateY(-8px);
+}
+
+/* IMAGE */
+
+.restaurant-card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+/* CARD BODY */
+
+.card-body-custom{
+    padding:22px;
+}
+
+.card-body-custom h4{
+    font-size:22px;
+    margin-bottom:10px;
+    font-weight:600;
+}
+
+.card-body-custom p{
+    color:#64748b;
+    font-size:14px;
+    line-height:1.6;
+}
+
+/* ACTION BUTTON */
+
+.btn-edit,
+.btn-delete{
+    padding:10px 18px;
+    border-radius:12px;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+/* EDIT */
+
+.btn-edit{
+    background:#3b82f6;
+    color:white;
+}
+
+.btn-edit:hover{
+    background:#2563eb;
+    color:white;
+}
+
+/* DELETE */
+
+.btn-delete{
+    background:#ef4444;
+    color:white;
+}
+
+.btn-delete:hover{
+    background:#dc2626;
+    color:white;
+}
+
+/* FORM CARD */
+
+.form-card{
+    background:white;
+    padding:35px;
+    border-radius:24px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.06);
+    max-width:750px;
+}
+
+/* INPUT */
+
+.form-control{
+    border-radius:14px;
+    padding:14px;
+    border:1px solid #dbeafe;
+    transition:0.3s;
+}
+
+.form-control:focus{
+    border-color:#22c55e;
+    box-shadow:0 0 0 4px rgba(34,197,94,0.1);
+}
+
+/* LABEL */
+
+.form-label{
+    font-weight:600;
+    margin-bottom:8px;
+}
+
+/* DASHBOARD CARD */
+
+.dashboard-card{
+    background:white;
+    padding:28px;
+    border-radius:24px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.05);
+    transition:0.3s;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-6px);
+}
+
+/* NUMBER */
+
+.dashboard-card h1{
+    font-size:42px;
+    margin-top:15px;
+    font-weight:700;
+}
+
+/* TABLE */
+
+.table-card{
+    background:white;
+    padding:25px;
+    border-radius:24px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.05);
+}
+
+.table{
+    margin-top:20px;
+}
+
+.table th{
+    color:#64748b;
+    font-weight:600;
+}
+
+.table td{
+    vertical-align:middle;
+}
+
+/* BADGE */
+
+.badge{
+    padding:10px 14px;
+    border-radius:12px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .sidebar{
+        width:100%;
+        height:auto;
+        position:relative;
+    }
+
+    .content{
+        margin-left:0;
+    }
+
+}
+
